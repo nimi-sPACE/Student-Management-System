@@ -26,7 +26,7 @@ python main.py
 
 ## Application Preview
 ! [Student Management System](screenshots/student management.png)
-"C:\Users\USER\Pictures\Screenshots\student management .png"
+
 
 ## Author
 Taiwo Precious Toluwanimi
