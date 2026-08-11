@@ -24,6 +24,9 @@ A Python-based Student Management System that allows users to manage student rec
 
 python main.py
 
-## Author
+## Application Preview
+! [Student Management System](screenshots/student management.png)
+"C:\Users\USER\Pictures\Screenshots\student management .png"
 
+## Author
 Taiwo Precious Toluwanimi
